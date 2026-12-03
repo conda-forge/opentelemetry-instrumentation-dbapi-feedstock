@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-dbapi" %}
-{% set version = "0.66b2" %}
+{% set version = "0.66b3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_dbapi-{{ version }}.tar.gz
-  sha256: 7661bb9fde82e97788d5f9c7bd90b2fd26500b1264dbe74daf6359f33a2d9898
+  sha256: 12fc75da43841db40830cbd69636bc09ef2c9150f06167356ec973d7d1e1f920
 
 build:
   noarch: python
@@ -22,8 +22,8 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation ==0.66b2
-    - opentelemetry-semantic-conventions ==0.66b2
+    - opentelemetry-instrumentation ==0.66b3
+    - opentelemetry-semantic-conventions ==0.66b3
     - wrapt <3.0.0,>=1.0.0
 
 test:
